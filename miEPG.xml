@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 17/12/2026 17:16" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 18/12/2026 16:51" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="LA1.es">
     <display-name>LA1.es</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%201.png" />
@@ -35,7 +35,7 @@
   </channel>
 	<programme start="20261217075000 +0100" stop="20261217103600 +0100" channel="LA1.es">
     <title>La hora de La 1: La hora de la actualidad T10 E249</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Información,Informativo) Magazine matinal en el que se reúne información de actualidad.
 · País: España
 · Dirección: Miguel Román.</desc>
@@ -45,12 +45,12 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>9.0/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217103600 +0100" stop="20261217145500 +0100" channel="LA1.es">
     <title>Mañaneros 360 T3 E84</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
     <desc>(Información,Informativo) Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Rosa Balsera, Joseba Gast, Juan Lopez-Pastor.
@@ -61,10 +61,10 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>7.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217145500 +0100" stop="20261217153000 +0100" channel="LA1.es">
+	<programme start="20261217145500 +0100" stop="20261217153100 +0100" channel="LA1.es">
     <title>Telediario 1</title>
     <sub-title>2014 | ★6.2/10</sub-title>
     <desc>(Información,Informativo) El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -77,7 +77,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153000 +0100" stop="20261217153500 +0100" channel="LA1.es">
+	<programme start="20261217153100 +0100" stop="20261217153600 +0100" channel="LA1.es">
     <title>Deportes 1</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Actualidad deportiva diaria nacional e internacional.
@@ -92,7 +92,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153500 +0100" stop="20261217154000 +0100" channel="LA1.es">
+	<programme start="20261217153600 +0100" stop="20261217153900 +0100" channel="LA1.es">
     <title>El tiempo</title>
     <sub-title>2014 | TP | ★6.2/10</sub-title>
     <desc>(Información,Meteorología) Información sobre la previsión meteorológica de TVE.
@@ -107,7 +107,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217154000 +0100" stop="20261217155000 +0100" channel="LA1.es">
+	<programme start="20261217153900 +0100" stop="20261217154900 +0100" channel="LA1.es">
     <title>Informativo territorial 2</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Espacio de emisión del informativo de cada centro territorial de TVE.
@@ -121,7 +121,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217155000 +0100" stop="20261217175000 +0100" channel="LA1.es">
+	<programme start="20261217154900 +0100" stop="20261217180000 +0100" channel="LA1.es">
     <title>Directo al grano T3 E249</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
@@ -132,7 +132,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261217175000 +0100" stop="20261217184000 +0100" channel="LA1.es">
+	<programme start="20261217180000 +0100" stop="20261217184900 +0100" channel="LA1.es">
     <title>Valle Salvaje T4 E127</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Series,Telenovela) Mauricio se enfrenta a José Luis para defender a Rosalía.
@@ -145,7 +145,7 @@
 			<value>12</value>
 		</rating>
 	</programme>
-	<programme start="20261217184000 +0100" stop="20261217194500 +0100" channel="LA1.es">
+	<programme start="20261217184900 +0100" stop="20261217194500 +0100" channel="LA1.es">
     <title>La Promesa T1 E971</title>
     <sub-title>2023 | ⑫</sub-title>
     <desc>(Series,Drama) Alonso explica a Curro que si Ángela no lo ha visitado es porque Leocadia y él pensaron que lo mejor era comprobar su estado antes. Curro jura su inocencia y confiesa que se hirió la cabeza tras la visita de Lorenzo, que lo angustió aposta.
@@ -1813,7 +1813,7 @@
 	</programme>
 	<programme start="20261217075000 +0100" stop="20261217103600 +0100" channel="ES: LA 1 SD">
     <title>La hora de La 1: La hora de la actualidad T10 E249</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Información,Informativo) Magazine matinal en el que se reúne información de actualidad.
 · País: España
 · Dirección: Miguel Román.</desc>
@@ -1823,12 +1823,12 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>9.0/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217103600 +0100" stop="20261217145500 +0100" channel="ES: LA 1 SD">
     <title>Mañaneros 360 T3 E84</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
     <desc>(Información,Informativo) Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Rosa Balsera, Joseba Gast, Juan Lopez-Pastor.
@@ -1839,10 +1839,10 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>7.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217145500 +0100" stop="20261217153000 +0100" channel="ES: LA 1 SD">
+	<programme start="20261217145500 +0100" stop="20261217153100 +0100" channel="ES: LA 1 SD">
     <title>Telediario 1</title>
     <sub-title>2014 | ★6.2/10</sub-title>
     <desc>(Información,Informativo) El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -1855,7 +1855,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153000 +0100" stop="20261217153500 +0100" channel="ES: LA 1 SD">
+	<programme start="20261217153100 +0100" stop="20261217153600 +0100" channel="ES: LA 1 SD">
     <title>Deportes 1</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Actualidad deportiva diaria nacional e internacional.
@@ -1870,7 +1870,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153500 +0100" stop="20261217154000 +0100" channel="ES: LA 1 SD">
+	<programme start="20261217153600 +0100" stop="20261217153900 +0100" channel="ES: LA 1 SD">
     <title>El tiempo</title>
     <sub-title>2014 | TP | ★6.2/10</sub-title>
     <desc>(Información,Meteorología) Información sobre la previsión meteorológica de TVE.
@@ -1885,7 +1885,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217154000 +0100" stop="20261217155000 +0100" channel="ES: LA 1 SD">
+	<programme start="20261217153900 +0100" stop="20261217154900 +0100" channel="ES: LA 1 SD">
     <title>Informativo territorial 2</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Espacio de emisión del informativo de cada centro territorial de TVE.
@@ -1899,7 +1899,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217155000 +0100" stop="20261217175000 +0100" channel="ES: LA 1 SD">
+	<programme start="20261217154900 +0100" stop="20261217180000 +0100" channel="ES: LA 1 SD">
     <title>Directo al grano T3 E249</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
@@ -1910,7 +1910,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261217175000 +0100" stop="20261217184000 +0100" channel="ES: LA 1 SD">
+	<programme start="20261217180000 +0100" stop="20261217184900 +0100" channel="ES: LA 1 SD">
     <title>Valle Salvaje T4 E127</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Series,Telenovela) Mauricio se enfrenta a José Luis para defender a Rosalía.
@@ -1923,7 +1923,7 @@
 			<value>12</value>
 		</rating>
 	</programme>
-	<programme start="20261217184000 +0100" stop="20261217194500 +0100" channel="ES: LA 1 SD">
+	<programme start="20261217184900 +0100" stop="20261217194500 +0100" channel="ES: LA 1 SD">
     <title>La Promesa T1 E971</title>
     <sub-title>2023 | ⑫</sub-title>
     <desc>(Series,Drama) Alonso explica a Curro que si Ángela no lo ha visitado es porque Leocadia y él pensaron que lo mejor era comprobar su estado antes. Curro jura su inocencia y confiesa que se hirió la cabeza tras la visita de Lorenzo, que lo angustió aposta.
@@ -3591,7 +3591,7 @@
 	</programme>
 	<programme start="20261217075000 +0100" stop="20261217103600 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>La hora de La 1: La hora de la actualidad T10 E249</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Información,Informativo) Magazine matinal en el que se reúne información de actualidad.
 · País: España
 · Dirección: Miguel Román.</desc>
@@ -3601,12 +3601,12 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>9.0/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217103600 +0100" stop="20261217145500 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>Mañaneros 360 T3 E84</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
     <desc>(Información,Informativo) Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Rosa Balsera, Joseba Gast, Juan Lopez-Pastor.
@@ -3617,10 +3617,10 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>7.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217145500 +0100" stop="20261217153000 +0100" channel="ES: LA 1 ᴴᴰ">
+	<programme start="20261217145500 +0100" stop="20261217153100 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>Telediario 1</title>
     <sub-title>2014 | ★6.2/10</sub-title>
     <desc>(Información,Informativo) El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -3633,7 +3633,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153000 +0100" stop="20261217153500 +0100" channel="ES: LA 1 ᴴᴰ">
+	<programme start="20261217153100 +0100" stop="20261217153600 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>Deportes 1</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Actualidad deportiva diaria nacional e internacional.
@@ -3648,7 +3648,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153500 +0100" stop="20261217154000 +0100" channel="ES: LA 1 ᴴᴰ">
+	<programme start="20261217153600 +0100" stop="20261217153900 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>El tiempo</title>
     <sub-title>2014 | TP | ★6.2/10</sub-title>
     <desc>(Información,Meteorología) Información sobre la previsión meteorológica de TVE.
@@ -3663,7 +3663,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217154000 +0100" stop="20261217155000 +0100" channel="ES: LA 1 ᴴᴰ">
+	<programme start="20261217153900 +0100" stop="20261217154900 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>Informativo territorial 2</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Espacio de emisión del informativo de cada centro territorial de TVE.
@@ -3677,7 +3677,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217155000 +0100" stop="20261217175000 +0100" channel="ES: LA 1 ᴴᴰ">
+	<programme start="20261217154900 +0100" stop="20261217180000 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>Directo al grano T3 E249</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
@@ -3688,7 +3688,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261217175000 +0100" stop="20261217184000 +0100" channel="ES: LA 1 ᴴᴰ">
+	<programme start="20261217180000 +0100" stop="20261217184900 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>Valle Salvaje T4 E127</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Series,Telenovela) Mauricio se enfrenta a José Luis para defender a Rosalía.
@@ -3701,7 +3701,7 @@
 			<value>12</value>
 		</rating>
 	</programme>
-	<programme start="20261217184000 +0100" stop="20261217194500 +0100" channel="ES: LA 1 ᴴᴰ">
+	<programme start="20261217184900 +0100" stop="20261217194500 +0100" channel="ES: LA 1 ᴴᴰ">
     <title>La Promesa T1 E971</title>
     <sub-title>2023 | ⑫</sub-title>
     <desc>(Series,Drama) Alonso explica a Curro que si Ángela no lo ha visitado es porque Leocadia y él pensaron que lo mejor era comprobar su estado antes. Curro jura su inocencia y confiesa que se hirió la cabeza tras la visita de Lorenzo, que lo angustió aposta.
@@ -5369,7 +5369,7 @@
 	</programme>
 	<programme start="20261217075000 +0100" stop="20261217103600 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>La hora de La 1: La hora de la actualidad T10 E249</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Información,Informativo) Magazine matinal en el que se reúne información de actualidad.
 · País: España
 · Dirección: Miguel Román.</desc>
@@ -5379,12 +5379,12 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>9.0/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217103600 +0100" stop="20261217145500 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>Mañaneros 360 T3 E84</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
     <desc>(Información,Informativo) Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Rosa Balsera, Joseba Gast, Juan Lopez-Pastor.
@@ -5395,10 +5395,10 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>7.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217145500 +0100" stop="20261217153000 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
+	<programme start="20261217145500 +0100" stop="20261217153100 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>Telediario 1</title>
     <sub-title>2014 | ★6.2/10</sub-title>
     <desc>(Información,Informativo) El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -5411,7 +5411,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153000 +0100" stop="20261217153500 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
+	<programme start="20261217153100 +0100" stop="20261217153600 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>Deportes 1</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Actualidad deportiva diaria nacional e internacional.
@@ -5426,7 +5426,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153500 +0100" stop="20261217154000 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
+	<programme start="20261217153600 +0100" stop="20261217153900 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>El tiempo</title>
     <sub-title>2014 | TP | ★6.2/10</sub-title>
     <desc>(Información,Meteorología) Información sobre la previsión meteorológica de TVE.
@@ -5441,7 +5441,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217154000 +0100" stop="20261217155000 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
+	<programme start="20261217153900 +0100" stop="20261217154900 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>Informativo territorial 2</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Espacio de emisión del informativo de cada centro territorial de TVE.
@@ -5455,7 +5455,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217155000 +0100" stop="20261217175000 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
+	<programme start="20261217154900 +0100" stop="20261217180000 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>Directo al grano T3 E249</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
@@ -5466,7 +5466,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261217175000 +0100" stop="20261217184000 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
+	<programme start="20261217180000 +0100" stop="20261217184900 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>Valle Salvaje T4 E127</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Series,Telenovela) Mauricio se enfrenta a José Luis para defender a Rosalía.
@@ -5479,7 +5479,7 @@
 			<value>12</value>
 		</rating>
 	</programme>
-	<programme start="20261217184000 +0100" stop="20261217194500 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
+	<programme start="20261217184900 +0100" stop="20261217194500 +0100" channel="ES: LA 1 ᵁᴴᴰ 3840P">
     <title>La Promesa T1 E971</title>
     <sub-title>2023 | ⑫</sub-title>
     <desc>(Series,Drama) Alonso explica a Curro que si Ángela no lo ha visitado es porque Leocadia y él pensaron que lo mejor era comprobar su estado antes. Curro jura su inocencia y confiesa que se hirió la cabeza tras la visita de Lorenzo, que lo angustió aposta.
@@ -7355,7 +7355,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261217143500 +0100" stop="20261217153500 +0100" channel="ES: LA 2 HD">
+	<programme start="20261217143500 +0100" stop="20261217153600 +0100" channel="ES: LA 2 HD">
     <title>El cazador T8 E168</title>
     <sub-title>2023 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
@@ -7368,7 +7368,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261217153500 +0100" stop="20261217162500 +0100" channel="ES: LA 2 HD">
+	<programme start="20261217153600 +0100" stop="20261217162900 +0100" channel="ES: LA 2 HD">
     <title>Saber y ganar T30 E685</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental.
@@ -7379,7 +7379,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261217162500 +0100" stop="20261217172000 +0100" channel="ES: LA 2 HD">
+	<programme start="20261217162900 +0100" stop="20261217172400 +0100" channel="ES: LA 2 HD">
     <title>Planeta helado II: Océanos helados</title>
     <sub-title>2022 | ⑦ | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) En la parte superior de nuestro planeta se encuentra el océano Ártico, un mundo de hielo y agua que cambia constantemente. También es el hogar de animales únicos como los osos polares, las focas arpa y las ballenas de Groenlandia.
@@ -7395,7 +7395,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217172000 +0100" stop="20261217175000 +0100" channel="ES: LA 2 HD">
+	<programme start="20261217172400 +0100" stop="20261217175200 +0100" channel="ES: LA 2 HD">
     <title>Asesinos salvajes E3</title>
     <sub-title>2023 | ⑦</sub-title>
     <desc>(Documentales,Naturaleza) Fuera de la vista, pero nunca fuera de la mente, estos letales y sigilosos depredadores son maestros del escondite, pero una vez que te encuentran, hay una alta probabilidad de que estés muerto. Leopardos, guepardos, zorros, mantis religiosas.
@@ -7407,7 +7407,7 @@
 			<value>7</value>
 		</rating>
 	</programme>
-	<programme start="20261217175000 +0100" stop="20261217195000 +0100" channel="ES: LA 2 HD">
+	<programme start="20261217175200 +0100" stop="20261217195000 +0100" channel="ES: LA 2 HD">
     <title>Malas lenguas T3 E523</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Magacín) Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
@@ -10470,7 +10470,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261217145700 +0100" stop="20261217153000 +0100" channel="ES: ANTENA 3 ᴴᴰ">
+	<programme start="20261217145700 +0100" stop="20261217152700 +0100" channel="ES: ANTENA 3 ᴴᴰ">
     <title>Antena 3 Noticias 1</title>
     <sub-title>★6.6/10</sub-title>
     <desc>(Información,Informativo) Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.
@@ -10482,7 +10482,7 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153000 +0100" stop="20261217153500 +0100" channel="ES: ANTENA 3 ᴴᴰ">
+	<programme start="20261217152700 +0100" stop="20261217153500 +0100" channel="ES: ANTENA 3 ᴴᴰ">
     <title>Deportes 1</title>
     <sub-title>2013 | ★6.0/10</sub-title>
     <desc>(Información,Deportes) Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.
@@ -10494,7 +10494,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153500 +0100" stop="20261217154000 +0100" channel="ES: ANTENA 3 ᴴᴰ">
+	<programme start="20261217153500 +0100" stop="20261217154900 +0100" channel="ES: ANTENA 3 ᴴᴰ">
     <title>Al detalle T1 E357</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Información,Informativo) Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.
@@ -10505,7 +10505,7 @@
 			<value>12</value>
 		</rating>
 	</programme>
-	<programme start="20261217154000 +0100" stop="20261217154500 +0100" channel="ES: ANTENA 3 ᴴᴰ">
+	<programme start="20261217154900 +0100" stop="20261217155500 +0100" channel="ES: ANTENA 3 ᴴᴰ">
     <title>Tu tiempo con Roberto Brasero</title>
     <sub-title>★6.2/10</sub-title>
     <desc>(Información,Meteorología) Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.
@@ -10517,7 +10517,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217154500 +0100" stop="20261217170000 +0100" channel="ES: ANTENA 3 ᴴᴰ">
+	<programme start="20261217155500 +0100" stop="20261217170000 +0100" channel="ES: ANTENA 3 ᴴᴰ">
     <title>Sueños de libertad T1 E712</title>
     <sub-title>2024 | ⑫</sub-title>
     <desc>(Series,Drama) Begoña Montes es una mujer atrapada en un matrimonio abusivo que busca la libertad para ella y su hijastra. Pero la España de 1958 no promete grandes oportunidades para una mujer sola.
@@ -12511,7 +12511,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217145400 +0100" stop="20261217151500 +0100" channel="ES: CUATRO HD">
+	<programme start="20261217145400 +0100" stop="20261217151700 +0100" channel="ES: CUATRO HD">
     <title>ElDesmarque de Cuatro mediodía. Lunes a viernes</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, "El Desmarque de Cuatro" ofrece imágenes curiosas del universo deportivo.
@@ -12523,7 +12523,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217151500 +0100" stop="20261217153000 +0100" channel="ES: CUATRO HD">
+	<programme start="20261217151700 +0100" stop="20261217153000 +0100" channel="ES: CUATRO HD">
     <title>El tiempo</title>
     <sub-title>2017 | ★6.0/10</sub-title>
     <desc>(Información,Meteorología) Espacio informativo que ofrece la previsión meteorológica.
@@ -14235,207 +14235,6 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217060500 +0100" stop="20261217080000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial de Fórmula 1 T2024 · GP de Australia: Carrera</title>
-    <sub-title>2024 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4182841" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261217080000 +0100" stop="20261217100000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial de Fórmula 1 T2023 · GP de Gran Bretaña: Carrera</title>
-    <sub-title>2023 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112382" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261217100000 +0100" stop="20261217110500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Decoded: Hamilton</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fórmula 1) Decoded: Hamilton.</desc>
-    <category>Deportes, Fórmula 1</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2366788V4113388" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217110500 +0100" stop="20261217131700 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial de Fórmula 1 T2024 · GP de China: Carrera</title>
-    <sub-title>2024 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4200440" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261217131700 +0100" stop="20261217135000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Gearbox T2026 E27</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
-    <category>Deportes, Fórmula 1</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2656926V4220780" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217135000 +0100" stop="20261217162000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Mónaco T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4478778" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261217162000 +0100" stop="20261217164000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Código F1 T2026 · Mónaco</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2579666V4220714" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217164000 +0100" stop="20261217172000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Gearbox T2026 E28</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
-    <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
-    <category>Deportes, Fórmula 1</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2679001V4220781" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217172000 +0100" stop="20261217192500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Barcelona. Catalunya T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.
-· País: España</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4480594" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261217192500 +0100" stop="20261217195000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Código F1 T2026 · Barcelona</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2586237V4220715" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217195000 +0100" stop="20261217220000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial de Fórmula 1 T2023 · GP de Hungría: Carrera</title>
-    <sub-title>2023 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113425" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217220000 +0100" stop="20261218000000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Austria T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4483984" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261218000000 +0100" stop="20261218001500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Código F1 T2026 · Austria</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2599313V4220716" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261218001500 +0100" stop="20261218015000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Gran Bretaña T2026 · Box, box</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4484313" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261218015000 +0100" stop="20261218034500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Arabia Saudí T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4367111" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261218034500 +0100" stop="20261218053500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial de Fórmula 1 T2023 · GP de Bélgica: Carrera</title>
-    <sub-title>2023 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113340" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261218053500 +0100" stop="20261218074100 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial de Fórmula 1 T2024 · GP de Japón: Carrera</title>
-    <sub-title>2024 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4195079" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
 	<programme start="20261218074100 +0100" stop="20261218094600 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Emilia Romagna T2025 · Carrera</title>
     <sub-title>2025 | TP</sub-title>
@@ -14448,16 +14247,13 @@
 	</programme>
 	<programme start="20261218094600 +0100" stop="20261218114500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2024 · GP de Baréin: Carrera</title>
-    <sub-title>2024 | TP | ★6.4/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Todos los pilotos y sus equipos han trabajado muy duro para brillar en la carrera, es el momento de ver quién se lleva la victoria del GP de Baréin.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4183193" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261218114500 +0100" stop="20261218140000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Mónaco T2025 · Carrera</title>
@@ -14494,16 +14290,13 @@
 	</programme>
 	<programme start="20261218161000 +0100" stop="20261218170000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Miami T2026 · Sprint</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4472237" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261218170000 +0100" stop="20261218191500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Miami T2026 · Carrera</title>
@@ -14625,7 +14418,7 @@
 	</programme>
 	<programme start="20261219080500 +0100" stop="20261219101000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2023 · GP de Azerbaiyán: Carrera</title>
-    <sub-title>2023 | TP | ★6.4/10</sub-title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4097806" />
@@ -14633,18 +14426,21 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219101000 +0100" stop="20261219121500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Canadá T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4378297" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261219121500 +0100" stop="20261219142000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2024 · GP de Miami: Carrera</title>
@@ -14710,7 +14506,7 @@
 	</programme>
 	<programme start="20261219191000 +0100" stop="20261219213000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2023 · GP de Singapur: Carrera</title>
-    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <sub-title>2023 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4129545" />
@@ -14718,7 +14514,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219213000 +0100" stop="20261219222500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
@@ -14775,13 +14571,16 @@
 	</programme>
 	<programme start="20261220023000 +0100" stop="20261220043500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Austria T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4382073" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220043500 +0100" stop="20261220063500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2024 · GP de Emilia Romagna: Carrera</title>
@@ -14950,16 +14749,13 @@
 	</programme>
 	<programme start="20261221032100 +0100" stop="20261221045600 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Gran Bretaña T2026 · Box, box</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4484313" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261221045600 +0100" stop="20261221053100 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Gearbox T2026 E23</title>
@@ -15363,16 +15159,13 @@
 	</programme>
 	<programme start="20261223025500 +0100" stop="20261223050500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2023 · GP de Hungría: Carrera</title>
-    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <sub-title>2023 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113425" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261223050500 +0100" stop="20261223070000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Arabia Saudí T2025 · Carrera</title>
@@ -15386,29 +15179,23 @@
 	</programme>
 	<programme start="20261223070000 +0100" stop="20261223085500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2023 · GP de Bélgica: Carrera</title>
-    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <sub-title>2023 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113340" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261223085500 +0100" stop="20261223110000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2024 · GP de Japón: Carrera</title>
-    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4195079" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261223110000 +0100" stop="20261223130500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Emilia Romagna T2025 · Carrera</title>
@@ -15504,16 +15291,13 @@
 	</programme>
 	<programme start="20261223234000 +0100" stop="20261224014000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial de Fórmula 1 T2024 · GP de Baréin: Carrera</title>
-    <sub-title>2024 | TP | ★6.4/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Todos los pilotos y sus equipos han trabajado muy duro para brillar en la carrera, es el momento de ver quién se lleva la victoria del GP de Baréin.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4183193" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261224014000 +0100" stop="20261224040000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Singapur T2026 · Carrera</title>
@@ -15534,5 +15318,218 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+	</programme>
+	<programme start="20261224051000 +0100" stop="20261224073000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial de Fórmula 1 T2023 · GP de Países Bajos: Carrera</title>
+    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113397" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224073000 +0100" stop="20261224093500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Miami T2025 · Carrera</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4372129" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224093500 +0100" stop="20261224101500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Gearbox T2026 E22</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2532625V4220775" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224101500 +0100" stop="20261224104000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>True Driver T2024 · Trazado por Tilke</title>
+    <sub-title>2024 | TP | ★5.8/10</sub-title>
+    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4242837" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224104000 +0100" stop="20261224114000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Bravissimo</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Bravissimo.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2470416V4215349" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224114000 +0100" stop="20261224141000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Mónaco T2026 · Carrera</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4478778" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261224141000 +0100" stop="20261224143000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Código F1 T2026 · Mónaco</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2579666V4220714" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224143000 +0100" stop="20261224153500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Decoded: Hamilton</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Decoded: Hamilton.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2366788V4113388" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224153500 +0100" stop="20261224161500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Gearbox T2026 E25</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2615952V4220778" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224161500 +0100" stop="20261224183000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Brasil T2026 · Carrera</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4514691" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261224183000 +0100" stop="20261224190500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Gearbox T2026 E29</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2706425V4220782" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224190500 +0100" stop="20261224211000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Las Vegas T2026 · Carrera</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4516459" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224211000 +0100" stop="20261224231500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Barcelona. Catalunya T2026 · Carrera</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.
+· País: España</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4480594" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261224231500 +0100" stop="20261224234000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Código F1 T2026 · Barcelona</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2586237V4220715" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261224234000 +0100" stop="20261225014500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial de Fórmula 1 T2023 · GP de Azerbaiyán: Carrera</title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4097806" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261225014500 +0100" stop="20261225035000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Canadá T2025 · Carrera</title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4378297" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261225035000 +0100" stop="20261225040500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>75 años de F1</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fórmula 1) 75 años de F1.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2432037V4179999" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 </tv>
