@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 21/12/2026 20:21" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 22/12/2026 18:04" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="LA1.es">
     <display-name>LA1.es</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%201.png" />
@@ -14235,181 +14235,6 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261221073500 +0100" stop="20261221084000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Decoded: Hamilton</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fórmula 1) Decoded: Hamilton.</desc>
-    <category>Deportes, Fórmula 1</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2366788V4113388" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261221084000 +0100" stop="20261221091000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Gearbox T2026 E21</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
-    <category>Deportes, Fórmula 1</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2511584V4220774" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261221091000 +0100" stop="20261221113000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Australia T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4356191" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261221113000 +0100" stop="20261221114500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Código F1 T2026 · Australia</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2507137V4220707" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261221114500 +0100" stop="20261221135500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Baréin T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4365108" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261221135500 +0100" stop="20261221144500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Gran Bretaña T2026 · Sprint</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4484325" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261221144500 +0100" stop="20261221165000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Gran Bretaña T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4484323" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261221165000 +0100" stop="20261221171500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Código F1 T2026 · Gran Bretaña</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2604573V4220717" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261221171500 +0100" stop="20261221191500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Bélgica T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4487762" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261221191500 +0100" stop="20261221193500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Código F1 T2026 · Bélgica</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2616593V4220718" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261221193500 +0100" stop="20261221213000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Arabia Saudí T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4367111" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261221213000 +0100" stop="20261221234500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Hungría T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4488192" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261221234500 +0100" stop="20261222011000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Países Bajos T2026 · Box, Box</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4489009" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261222011000 +0100" stop="20261222031500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial de Fórmula 1 T2024 · GP de Catar: Carrera</title>
-    <sub-title>2024 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4321302" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261222031500 +0100" stop="20261222051100 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial de Fórmula 1 T2023 · GP de Austria: Carrera</title>
-    <sub-title>2023 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112346" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261222051100 +0100" stop="20261222070500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
-    <title>Mundial F1 - GP de Japón T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
-    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
-    <category>Deportes, Motor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4364132" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
 	<programme start="20261222070500 +0100" stop="20261222073500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Gearbox T2025 E20</title>
     <sub-title>TP | ★6.0/10</sub-title>
@@ -14677,7 +14502,7 @@
 	</programme>
 	<programme start="20261223140500 +0100" stop="20261223162000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Azerbaiyán T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4501860" />
@@ -14685,7 +14510,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261223162000 +0100" stop="20261223170000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
@@ -14729,7 +14554,7 @@
 	</programme>
 	<programme start="20261223195000 +0100" stop="20261223212500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Próxima Parada: Madring</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Fórmula 1) Próxima Parada: Madring.</desc>
     <category>Deportes, Fórmula 1</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2654109V4391623" />
@@ -14737,7 +14562,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261223212500 +0100" stop="20261223234000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
@@ -14762,13 +14587,16 @@
 	</programme>
 	<programme start="20261224014000 +0100" stop="20261224040000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de Singapur T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4507681" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261224040000 +0100" stop="20261224051000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
     <title>Mundial F1 - GP de España. Madrid T2026 · Box, Box</title>
@@ -15470,6 +15298,201 @@
 		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228044500 +0100" stop="20261228064000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial de Fórmula 1 T2024 · GP de Austria: Carrera</title>
+    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4232851" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228064000 +0100" stop="20261228084000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial de Fórmula 1 T2023 · GP de Catar: Carrera</title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4133729" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228084000 +0100" stop="20261228105500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Azerbaiyán T2026 · Carrera</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4501860" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228105500 +0100" stop="20261228113500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Gearbox T2026 E25</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2615952V4220778" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228113500 +0100" stop="20261228140000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Baréin T2026 · Carrera</title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4467148" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228140000 +0100" stop="20261228154500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Italia T2025 · Carrera</title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4372065" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228154500 +0100" stop="20261228174500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial de Fórmula 1 T2024 · GP de Gran Bretaña: Carrera</title>
+    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4238965" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228174500 +0100" stop="20261228200500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Singapur T2026 · Carrera</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4507681" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228200500 +0100" stop="20261228204000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Gearbox T2026 E29</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2706425V4220782" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228204000 +0100" stop="20261228210500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Código F1 T2026 · Las Vegas</title>
+    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2710983V4220728" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228210500 +0100" stop="20261228221000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Decoded: Hamilton</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Decoded: Hamilton.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2366788V4113388" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261228221000 +0100" stop="20261229001500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial de Fórmula 1 T2023 · GP de Abu Dabi: Carrera</title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4144808" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261229001500 +0100" stop="20261229011500 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Bravissimo</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Fórmula 1) Bravissimo.</desc>
+    <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2470416V4215349" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261229011500 +0100" stop="20261229032000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial F1 - GP de Azerbaiyán T2025 · Carrera</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4418973" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261229032000 +0100" stop="20261229053000 +0100" channel="DAZN F1 RAW ᵃᵐᶻ">
+    <title>Mundial de Fórmula 1 T2024 · GP de Hungría: Carrera</title>
+    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
+    <category>Deportes, Motor</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4246250" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 </tv>
